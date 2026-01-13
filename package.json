@@ -1,0 +1,38 @@
+{
+  "name": "claude-pack",
+  "version": "0.1.0",
+  "description": "CLI tool to package, version, and distribute Claude Code command bundles",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "claude-pack": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "cli",
+    "commands",
+    "packager"
+  ],
+  "author": "Samer Shaker",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "dependencies": {
+    "commander": "^13.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
