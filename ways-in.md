@@ -8,3 +8,9 @@ One command, `claude-pack`, run in the folder that holds the pack. It is a Node.
 - `claude-pack validate`: check the pack.
 
 Exit result 0 means success; 1 means an error or a problem found.
+
+How the factory builds and runs it:
+
+- build: `npm ci`
+- build: `npm run build`
+- run: `node dist/cli.js`
